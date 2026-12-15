@@ -23,7 +23,7 @@ At Helm’s Deep you can watch the ladders approach from above, pick a hero, and
 | **Legolas · Fighting on the wall** | **Aragorn · Melee prototype** |
 | [![Enemy infantry crest the wall beside Legolas](media/battlements.jpg)](media/battlements.jpg) | [![Aragorn fighting in a crowd in an earlier combat test](media/aragorn.jpg)](media/aragorn.jpg) |
 
-*Captured in development builds. Select a screenshot for the full-resolution image. The GIF is a short preview, not a frame-rate benchmark.*
+*Captured in development builds. Select a screenshot for the full-resolution image. The GIF is a short preview. Frame rates vary by scene.*
 
 ## How it plays
 
@@ -36,7 +36,7 @@ At Helm’s Deep you can watch the ladders approach from above, pick a hero, and
 
 The [hero HUD](media/controls.jpg) puts the portrait, health, ability icons, cooldowns and troop orders along the bottom of the screen. The minimap stays visible. Available actions depend on the hero and their current state.
 
-[Latest build · RTS capture from 7c2](media/strategy-7c2.jpg) &nbsp; · &nbsp; [Offline gallery](gallery.html) — open the downloaded file with its media folder and use **F8** to compare views.
+[Latest build · RTS capture from 7c2](media/strategy-7c2.jpg) &nbsp; · &nbsp; [Offline gallery · 9 MB ZIP](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-Gameplay-Gallery.zip) — unzip, open `gallery.html` and press **F8** to compare views.
 
 ## Engineering
 
@@ -59,9 +59,12 @@ The percentage is an estimate for the rendering workstream. Actual FPS varies by
 
 ## Builds
 
-[Experimental downloads and release notes](https://github.com/niczapol/bfme-hero-mode-showcase/releases) · [Download the gameplay reel](https://raw.githubusercontent.com/niczapol/bfme-hero-mode-showcase/main/media/gameplay.mp4)
+**[7c2 experimental preview](https://github.com/niczapol/bfme-hero-mode-showcase/releases/tag/preview-7c2.1)** · [All releases](https://github.com/niczapol/bfme-hero-mode-showcase/releases)
 
-**No standalone playable release yet.** Check the contents of each preview before downloading. GitHub’s **Source code** archives contain the showcase files. The game, HD pack and development repository are separate.
+- [Gameplay gallery and video · 9 MB ZIP](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-Gameplay-Gallery.zip) work without the game. Unzip the archive and open `gallery.html` in a browser.
+- [Windows module and compatibility check · 1.7 MB ZIP](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-7c2-Experimental-SDK-Preview.zip) includes the compiled DLL, configuration and a read-only tool for checking BFME 1.03 files. English and Russian instructions are included.
+
+**This preview cannot install or launch the mod.** Work continues on packaging the assets and launcher. GitHub’s **Source code** archives only contain this showcase. The game, HD pack and mod source are separate.
 
 ## Credits
 

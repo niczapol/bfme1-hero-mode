@@ -1,7 +1,7 @@
 <h1 align="center">BFME · Hero Mode</h1>
 
 <p align="center">
-  <strong>Командуй армией. Выйди на стену за Леголаса. Вернись к стратегии одной клавишей.</strong><br>
+  <strong>Командуй армией. Защищай стену за Леголаса. Вернись к стратегии одной клавишей.</strong><br>
   Модификация с управлением от третьего лица для первой <em>The Battle for Middle-earth</em> (2004).
 </p>
 
@@ -36,7 +36,7 @@
 
 На [панели героя](media/controls.jpg) видны портрет, здоровье, способности, перезарядка и команды отрядам. Мини-карта остаётся на экране. Набор доступных действий зависит от выбранного героя и его состояния.
 
-[Кадр RTS из новой сборки 7c2](media/strategy-7c2.jpg) &nbsp; · &nbsp; [Офлайн-галерея](gallery.html) — откройте скачанный файл рядом с папкой media и нажмите **F8** для смены ракурса.
+[Кадр RTS из новой сборки 7c2](media/strategy-7c2.jpg) &nbsp; · &nbsp; [Офлайн-галерея · ZIP, 9 МБ](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-Gameplay-Gallery.zip) — распакуйте архив и откройте `gallery.html`. Нажмите **F8**, чтобы сравнить два ракурса.
 
 ## Как это устроено
 
@@ -59,9 +59,12 @@
 
 ## Сборки
 
-[Экспериментальные версии и описание файлов](https://github.com/niczapol/bfme-hero-mode-showcase/releases) · [Скачать ролик с игровым процессом](https://raw.githubusercontent.com/niczapol/bfme-hero-mode-showcase/main/media/gameplay.mp4)
+**[Экспериментальная версия 7c2](https://github.com/niczapol/bfme-hero-mode-showcase/releases/tag/preview-7c2.1)** · [Все выпуски](https://github.com/niczapol/bfme-hero-mode-showcase/releases)
 
-**Самостоятельной игровой версии для скачивания пока нет.** Перед загрузкой проверь состав конкретного выпуска. Автоматические архивы **Source code** на GitHub содержат материалы витрины. Игра, HD-пакет и рабочие исходники хранятся отдельно.
+- [Галерея и ролик · ZIP, 9 МБ](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-Gameplay-Gallery.zip) работают без игры. Распакуйте архив и откройте `gallery.html` в браузере.
+- [Модуль и проверка совместимости · Windows, ZIP, 1,7 МБ](https://github.com/niczapol/bfme-hero-mode-showcase/releases/download/preview-7c2.1/HeroMode-7c2-Experimental-SDK-Preview.zip) содержат собранную DLL, настройки и программу для проверки файлов BFME 1.03. Инструкции на русском и английском внутри.
+
+**Установить и запустить мод из этого предрелиза пока нельзя.** Переносимая сборка ресурсов и запуск ещё в работе. Автоматические архивы **Source code** на GitHub содержат только материалы витрины. Игра, HD-пакет и исходный код мода в комплект не входят.
 
 ## Авторы
 
