@@ -1,10 +1,12 @@
 # BFME Hero Mode
 
-**English** · [Русский](README.ru.md) · [Downloads](https://github.com/niczapol/bfme1-hero-mode/releases) · [C++ source](src)
+**English** · [Русский](README.ru.md) · [Releases](https://github.com/niczapol/bfme1-hero-mode/releases) · [C++ source](src)
 
-Hero Mode adds third-person control of heroes to *The Lord of the Rings: The Battle for Middle-earth* (2004). Select a hero and press **F8** to take control. Press **F8** again to return to the strategy view. The battle continues in both modes.
+Hero Mode adds third-person hero controls to *The Lord of the Rings: The Battle for Middle-earth* (2004).
 
-<p align="center"><img src="media/legolas.gif" width="704" alt="Moving a hero and turning the third-person camera during a battle"></p>
+Select a hero and press **F8**. The camera moves in and the minimap, portrait and ability buttons shift into the hero HUD. Press **F8** again to return to army control.
+
+<p align="center"><img src="media/f8.gif" width="672" alt="F8 switches to third-person control and back as the minimap, portrait and ability buttons move between layouts"></p>
 
 ## Features
 
@@ -13,9 +15,7 @@ Hero Mode adds third-person control of heroes to *The Lord of the Rings: The Bat
 - Give orders to nearby troops while controlling a hero.
 - Track health, cooldowns and squad commands on a dedicated hero HUD.
 
-When you switch modes, the minimap, portrait and ability icons move into their new positions.
-
-<p align="center"><img src="media/mode-switch.gif" width="624" alt="The camera moves behind the hero and the interface rearranges, then returns to the strategy layout"></p>
+<p align="center"><img src="media/legolas.gif" width="672" alt="Moving a hero and turning the camera during a battle"></p>
 
 ## In development
 
@@ -23,9 +23,9 @@ When you switch modes, the minimap, portrait and ability icons move into their n
 - **Movement** · heroes can still get stuck in crowds, on stairs and along wall edges.
 - **Installation** · the first target is Windows with BFME 1.03 and the [KALLIS texture pack](https://www.moddb.com/downloads/kallis-bfme-texture-pack).
 
-## Downloads
+## Builds
 
-[**Releases**](https://github.com/niczapol/bfme1-hero-mode/releases) is where playable builds will be published. The current technical preview includes the compiled module and a compatibility checker. You can also [run the controller example](examples) without the game.
+[Releases](https://github.com/niczapol/bfme1-hero-mode/releases) contains the 7c2 technical build with the compiled module and its configuration. A playable build with an installer is in development.
 
 ## Controls
 
@@ -36,11 +36,11 @@ When you switch modes, the minimap, portrait and ability icons move into their n
 | **Left click** · **1–6** | Attack and use abilities |
 | **F** · **G** · **C** | Follow, hold position or attack |
 
-## Implementation
+## Development
 
-The Windows mod uses C++ and Win32. Its renderer samples intermediate poses between simulation updates to smooth motion while preserving the pace of the battle.
+Hero Mode uses C++ and Win32. The renderer samples intermediate poses between simulation updates to smooth motion while preserving the pace of the battle.
 
-The public code covers [camera collision](src/hero_camera_arm.h), [movement](src/hero_math.h), [mouse input](src/hero_input_routing.h) and [BFME file validation](compatibility). The [camera tests](tests/test_camera_arm.cpp) check distance limits across 20,301 combinations of camera distance and terrain contact.
+[Controller source](src) · [Compatibility checker](compatibility)
 
 **Developer** · [niczapol](https://github.com/niczapol)<br>
 **HD graphics** · der-Kalli, MrStafflink, RiderOfRohan and the BFME 1 HD Edition team
