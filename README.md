@@ -36,6 +36,8 @@ At Helm’s Deep you can watch the ladders approach from above, pick a hero, and
 
 The [hero HUD](media/controls.jpg) puts the portrait, health, ability icons, cooldowns and troop orders along the bottom of the screen. The minimap stays visible. Available actions depend on the hero and their current state.
 
+[Latest build · RTS capture from 7c2](media/strategy-7c2.jpg) &nbsp; · &nbsp; [Offline gallery](gallery.html) — open the downloaded file with its media folder and use **F8** to compare views.
+
 ## Engineering
 
 **C++ · Win32 · x86 · Python · W3D animation · DDS texture atlases**
